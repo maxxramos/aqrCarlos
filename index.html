@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Arq. Carlos Javier Di Landro — Arquitectura, Dirección y Gestión de Obras en Punta del Este, Montevideo y Milán. Más de 21 años de trayectoria."
+    />
+    <meta
+      name="keywords"
+      content="arquitecto, punta del este, montevideo, dirección de obras, gestión de obras, carlos di landro, uruguay"
+    />
+    <meta property="og:title" content="Arq. Carlos Javier Di Landro" />
+    <meta
+      property="og:description"
+      content="Proyectamos tus ideas, construimos tu realidad. Arquitectura · Dirección de Obras · Gestión de Obras."
+    />
+    <meta property="og:type" content="website" />
+    <title>Arq. Carlos Javier Di Landro | Arquitectura · Dirección · Gestión de Obras</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+
+    <!-- ═══════════════════════════════════════
+         NAVBAR
+    ═══════════════════════════════════════ -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+
+        <a href="#inicio" class="navbar__logo">
+          <img src="img/logo.png" alt="Arq. Carlos Javier Di Landro" />
+        </a>
+
+        <nav class="navbar__nav" id="navMenu" role="navigation">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button
+          class="navbar__hamburger"
+          id="hamburger"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ═══════════════════════════════════════
+           HERO / INICIO
+      ═══════════════════════════════════════ -->
+      <section class="hero" id="inicio">
+
+        <video
+          class="hero__bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          aria-hidden="true"
+        >
+          <source src="img/obra.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__overlay" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+          <div class="hero__content fade-in">
+            <span class="hero__badge">Arquitecto · Punta del Este · Uruguay</span>
+            <h1 class="hero__title">Arquitecto</h1>
+            <p class="hero__subtitle">Carlos Javier Di Landro</p>
+            <p class="hero__slogan">Proyectamos tus ideas, construimos tu realidad.</p>
+            <div class="hero__actions">
+              <a href="#contacto" class="btn btn--white btn--lg">
+                <i data-lucide="phone"></i>
+                Consultanos
+              </a>
+              <a href="#servicios" class="btn btn--ghost btn--lg">
+                Nuestros Servicios
+                <i data-lucide="arrow-down"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+           SERVICIOS
+      ═══════════════════════════════════════ -->
+      <section class="section services" id="servicios">
+        <div class="container">
+
+          <div class="section__header fade-in">
+            <span class="section__tag">Lo que hacemos</span>
+            <h2 class="section__title">Nuestros Servicios</h2>
+            <p class="section__subtitle">
+              Soluciones integrales en arquitectura, dirección y gestión de obras
+              con más de 21 años de experiencia profesional.
+            </p>
+          </div>
+
+          <div class="services__grid fade-in">
+
+            <!-- Arquitectura -->
+            <div
+              class="service-card"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              data-modal="modal-arquitectura"
+            >
+              <div class="service-card__icon"><i data-lucide="drafting-compass"></i></div>
+              <h4>Arquitectura</h4>
+              <p>
+                Diseño y desarrollo de proyectos arquitectónicos residenciales
+                y comerciales adaptados a cada cliente y contexto.
+              </p>
+              <span class="service-card__cta">Ver más <i data-lucide="arrow-right"></i></span>
+            </div>
+
+            <!-- Dirección de Obras -->
+            <div
+              class="service-card"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              data-modal="modal-direccion"
+            >
+              <div class="service-card__icon"><i data-lucide="hard-hat"></i></div>
+              <h4>Dirección de Obras</h4>
+              <p>
+                Supervisión técnica y control integral de la ejecución de obra,
+                garantizando calidad, plazos y presupuesto.
+              </p>
+              <span class="service-card__cta">Ver más <i data-lucide="arrow-right"></i></span>
+            </div>
+
+            <!-- Gestión de Obras -->
+            <div
+              class="service-card"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              data-modal="modal-gestion"
+            >
+              <div class="service-card__icon"><i data-lucide="clipboard-list"></i></div>
+              <h4>Gestión de Obras</h4>
+              <p>
+                Administración completa del proyecto: coordinación de equipos,
+                proveedores, cronogramas y documentación técnica.
+              </p>
+              <span class="service-card__cta">Ver más <i data-lucide="arrow-right"></i></span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+           NOSOTROS
+      ═══════════════════════════════════════ -->
+      <section class="section about" id="nosotros">
+        <div class="container">
+
+          <div class="about__layout fade-in">
+
+            <!-- Imagen -->
+            <div class="about__photo-col">
+              <div class="about__photo-wrap">
+                <img src="img/carlos.png" alt="Arq. Carlos Javier Di Landro" class="about__photo" />
+              </div>
+              <div class="about__photo-info">
+                <span class="about__photo-name">Carlos Javier Di Landro</span>
+                <span class="about__photo-role">Arquitecto · Dirección de Obras · Gestión de Obras</span>
+                <span class="about__photo-location">
+                  <i data-lucide="map-pin"></i>
+                  Montevideo · Punta del Este · Milán
+                </span>
+              </div>
+            </div>
+
+            <!-- Texto -->
+            <div class="about__text-col">
+              <span class="section__tag">Quién soy</span>
+              <h2 class="section__title about__title">21 años construyendo excelencia</h2>
+              <p>
+                Soy el Arq. Carlos Javier Di Landro, profesional uruguayo con más de dos décadas
+                de trayectoria en arquitectura, dirección y gestión de obras residenciales
+                y comerciales de alto nivel en Montevideo, Punta del Este y Milán, Italia.
+              </p>
+              <p>
+                A lo largo de mi carrera he liderado proyectos de gran envergadura —desde edificios
+                en torre hasta residencias de alto estándar— con foco en la calidad constructiva,
+                el cumplimiento de plazos y la coordinación eficiente de equipos multidisciplinarios.
+              </p>
+
+              <div class="about__highlights">
+                <div class="about__highlight">
+                  <i data-lucide="building-2"></i>
+                  <div>
+                    <strong>Obra Modelo Península · L3 Arquitectura</strong>
+                    <span>Dirección de edificio PB + 4 pisos en Punta del Este. Calle 26 y Calle 24.</span>
+                  </div>
+                </div>
+                <div class="about__highlight">
+                  <i data-lucide="tree-pine"></i>
+                  <div>
+                    <strong>The Garzon School · Enkelgroup</strong>
+                    <span>Jefe de Obra del Masterplan diseñado por Rossan Bosch. Entregado en 8 meses.</span>
+                  </div>
+                </div>
+                <div class="about__highlight">
+                  <i data-lucide="layers"></i>
+                  <div>
+                    <strong>Torres y Edificios de Alto Nivel</strong>
+                    <span>Jardines de la Sierra, Sea Port, Bellagio, Gauguin, Acqua · 14+ años de trayectoria.</span>
+                  </div>
+                </div>
+                <div class="about__highlight">
+                  <i data-lucide="globe"></i>
+                  <div>
+                    <strong>Experiencia Internacional · Milán, Italia</strong>
+                    <span>3 años en dirección técnica y mantenimiento en Hospital Fatebenefratelli.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+           CONTACTO
+      ═══════════════════════════════════════ -->
+      <section class="section contact" id="contacto">
+        <div class="container">
+
+          <div class="section__header fade-in">
+            <span class="section__tag">Hablemos</span>
+            <h2 class="section__title">Contacto</h2>
+            <p class="section__subtitle">
+              Lunes a Viernes de 7 a.m. a 5 p.m. Estamos disponibles para tu consulta.
+            </p>
+          </div>
+
+          <div class="contact__inner fade-in">
+
+            <!-- Cards de contacto -->
+            <div class="contact__cards-grid">
+
+              <a
+                href="https://wa.me/59899410329"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card contact-card--wpp"
+              >
+                <div class="contact-card__icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </div>
+                <span class="contact-card__label">WhatsApp</span>
+                <span class="contact-card__value">099 410 329</span>
+              </a>
+
+              <a href="tel:+59899410329" class="contact-card contact-card--phone">
+                <div class="contact-card__icon"><i data-lucide="phone"></i></div>
+                <span class="contact-card__label">Llamadas</span>
+                <span class="contact-card__value">099 410 329</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/javierdilandro/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card contact-card--instagram"
+              >
+                <div class="contact-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </div>
+                <span class="contact-card__label">Instagram</span>
+                <span class="contact-card__value">@javierdilandro</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/carlos-javier-di-landro-3593262a/?originalSubdomain=uy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card contact-card--linkedin"
+              >
+                <div class="contact-card__icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </div>
+                <span class="contact-card__label">LinkedIn</span>
+                <span class="contact-card__value">Carlos J. Di Landro</span>
+              </a>
+
+            </div>
+
+            <!-- Horarios -->
+            <div class="contact__hours-row">
+              <div class="contact__hours-title">
+                <i data-lucide="clock"></i>
+                <h3>Horario de Atención</h3>
+              </div>
+              <div class="contact__schedule">
+                <div class="contact__schedule-item">
+                  <span class="contact__day">Lunes – Viernes</span>
+                  <span class="contact__time">7:00 a.m. – 5:00 p.m.</span>
+                </div>
+                <div class="contact__schedule-item contact__schedule-item--closed">
+                  <span class="contact__day">Sábado – Domingo</span>
+                  <span class="contact__time">Cerrado</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dirección -->
+            <div class="contact__address-row">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <strong>Dirección</strong>
+                <span>Punta del Este — Calle 26 y Calle 24</span>
+              </div>
+            </div>
+
+            <!-- Mapa -->
+            <div class="contact__map-row" id="mapa">
+              <iframe
+                src="https://maps.google.com/maps?q=-34.9618701,-54.9415381&z=17&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación Arq. Carlos Javier Di Landro — Punta del Este"
+              ></iframe>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════
+         FOOTER
+    ═══════════════════════════════════════ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+
+        <div class="footer__brand">
+          <img src="img/logo.png" alt="Arq. Carlos Javier Di Landro" class="footer__logo" />
+          <div class="footer__brand-text">
+            <span class="footer__brand-name">Arq. Carlos Javier Di Landro</span>
+            <span class="footer__brand-slogan">Proyectamos tus ideas, construimos tu realidad.</span>
+          </div>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navegación del pie de página">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+      </div>
+      <div class="container footer__copy-row">
+        <p>© 2026 Arq. Carlos Javier Di Landro. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════
+         MODALES — SERVICIOS
+    ═══════════════════════════════════════ -->
+
+    <!-- Modal Arquitectura -->
+    <div class="modal-overlay" id="modal-arquitectura" role="dialog" aria-modal="true" aria-labelledby="modal-arquitectura-title">
+      <div class="modal">
+        <button class="modal__close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+        <div class="modal__icon"><i data-lucide="drafting-compass"></i></div>
+        <h3 class="modal__title" id="modal-arquitectura-title">Arquitectura</h3>
+        <div class="modal__body">
+          <p>
+            Ofrezco servicios de diseño arquitectónico integral, desde la conceptualización
+            hasta la documentación ejecutiva. Cada proyecto es abordado con una mirada
+            funcional, estética y sustentable, adaptada a las necesidades del cliente
+            y al contexto urbano o natural del emplazamiento.
+          </p>
+          <ul>
+            <li><i data-lucide="check"></i> Anteproyecto y proyecto arquitectónico</li>
+            <li><i data-lucide="check"></i> Planos ejecutivos y memoria constructiva</li>
+            <li><i data-lucide="check"></i> Diseño de residencias, locales y edificios</li>
+            <li><i data-lucide="check"></i> Ampliaciones y reformas</li>
+            <li><i data-lucide="check"></i> Coordinación con organismos públicos (permisos, aprobaciones)</li>
+          </ul>
+        </div>
+        <a
+          href="https://wa.me/59899410329?text=Hola%20Carlos%2C%20me%20interesa%20consultar%20sobre%20servicios%20de%20Arquitectura."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal__cta btn btn--primary"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar
+        </a>
+      </div>
+    </div>
+
+    <!-- Modal Dirección de Obras -->
+    <div class="modal-overlay" id="modal-direccion" role="dialog" aria-modal="true" aria-labelledby="modal-direccion-title">
+      <div class="modal">
+        <button class="modal__close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+        <div class="modal__icon"><i data-lucide="hard-hat"></i></div>
+        <h3 class="modal__title" id="modal-direccion-title">Dirección de Obras</h3>
+        <div class="modal__body">
+          <p>
+            Como Director de Obras asumo la responsabilidad técnica y legal de la ejecución,
+            velando por que la construcción respete fielmente el proyecto, los estándares de
+            calidad y los plazos pactados. Mi trayectoria incluye edificios de gran escala
+            y residencias de alto nivel en Uruguay e Italia.
+          </p>
+          <ul>
+            <li><i data-lucide="check"></i> Supervisión técnica permanente en obra</li>
+            <li><i data-lucide="check"></i> Control de calidad de materiales y ejecución</li>
+            <li><i data-lucide="check"></i> Seguimiento de cronograma y avance de obra</li>
+            <li><i data-lucide="check"></i> Coordinación con proyectistas y contratistas</li>
+            <li><i data-lucide="check"></i> Informes técnicos periódicos al comitente</li>
+            <li><i data-lucide="check"></i> Habilitaciones y gestión municipal</li>
+          </ul>
+        </div>
+        <a
+          href="https://wa.me/59899410329?text=Hola%20Carlos%2C%20me%20interesa%20consultar%20sobre%20Direcci%C3%B3n%20de%20Obras."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal__cta btn btn--primary"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar
+        </a>
+      </div>
+    </div>
+
+    <!-- Modal Gestión de Obras -->
+    <div class="modal-overlay" id="modal-gestion" role="dialog" aria-modal="true" aria-labelledby="modal-gestion-title">
+      <div class="modal">
+        <button class="modal__close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+        <div class="modal__icon"><i data-lucide="clipboard-list"></i></div>
+        <h3 class="modal__title" id="modal-gestion-title">Gestión de Obras</h3>
+        <div class="modal__body">
+          <p>
+            La gestión integral de obras requiere planificación, liderazgo y control
+            simultáneo de múltiples variables. Me encargo de la administración completa
+            del proceso constructivo, coordinando todas las partes involucradas para
+            asegurar resultados óptimos.
+          </p>
+          <ul>
+            <li><i data-lucide="check"></i> Planificación y programación de obras</li>
+            <li><i data-lucide="check"></i> Control de presupuesto y costos</li>
+            <li><i data-lucide="check"></i> Coordinación de subcontratistas y proveedores</li>
+            <li><i data-lucide="check"></i> Gestión de compras y logística de materiales</li>
+            <li><i data-lucide="check"></i> Administración de contratos y documentación</li>
+            <li><i data-lucide="check"></i> Programas de mantenimiento post-entrega</li>
+          </ul>
+        </div>
+        <a
+          href="https://wa.me/59899410329?text=Hola%20Carlos%2C%20me%20interesa%20consultar%20sobre%20Gesti%C3%B3n%20de%20Obras."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal__cta btn btn--primary"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar
+        </a>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         BOTÓN FLOTANTE WHATSAPP
+    ═══════════════════════════════════════ -->
+    <a
+      href="https://wa.me/59899410329"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-wpp"
+      aria-label="Contactar por WhatsApp"
+    >
+      <span class="float-wpp__tooltip">¡Escribinos!</span>
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+
+  </body>
+</html>
